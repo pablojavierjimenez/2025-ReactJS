@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "semi": true,
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "jsxSingleQuote": false,
+  "bracketSameLine": false,
+  "proseWrap": "preserve",
+  "htmlWhitespaceSensitivity": "css",
+  "plugins": ["prettier-plugin-tailwindcss", "prettier-plugin-css-order"],
+  "cssDeclarationSorterOrder": "alphabetical",
+  "overrides": [
+    {
+      "files": "*.json",
+      "options": { "singleQuote": false }
+    },
+    {
+      "files": "*.md",
+      "options": { "proseWrap": "always" }
+    },
+    {
+      "files": "*.{yml,yaml}",
+      "options": { "singleQuote": false }
+    }
+  ]
+}

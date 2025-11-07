@@ -1,0 +1,23 @@
+{
+  "customSyntax": "postcss-styled-syntax",
+  "extends": ["stylelint-config-standard", "stylelint-config-styled-components"],
+  "rules": {
+    "color-hex-length": "short",
+    "declaration-block-no-duplicate-properties": true,
+    "no-empty-source": null,
+    "property-no-unknown": true,
+    "selector-class-pattern": null,
+    "value-keyword-case": [
+      "lower",
+      {
+        "ignoreProperties": ["composes"]
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "customSyntax": "postcss-styled-syntax",
+      "files": ["**/*.tsx", "**/*.ts", "**/*.jsx", "**/*.js"]
+    }
+  ]
+}
