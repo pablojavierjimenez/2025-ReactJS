@@ -1,0 +1,9 @@
+.itemRow {
+  align-items: center;
+  display: flex;
+  gap: 10;
+  justify-content: space-between;
+  margin: 4px 0;
+  padding: 0 6px;
+  width: 350px;
+}
